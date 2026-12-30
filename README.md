@@ -1,6 +1,6 @@
 # Understanding Jailbreak Attacks Through Representation Space
 
-**Study notes on:** Lin, He, Xu, Xing, Yamada, Liu, Tang. *Towards Understanding Jailbreak Attacks in LLMs: A Representation Space Analysis.* EMNLP 2024, pp. 7067–7085. [Authors' code](https://github.com/yuplin2333/representation-space-jailbreak)
+**Study notes on:** Lin, He, Xu, Xing, Yamada, Liu, Tang. *Towards Understanding Jailbreak Attacks in LLMs: A Representation Space Analysis.* EMNLP 2024, pp. 7067–7085. [Paper (PDF)](2024.emnlp-main.401.pdf) · [ACL Anthology](https://aclanthology.org/2024.emnlp-main.401/) · [Authors' code](https://github.com/yuplin2333/representation-space-jailbreak)
 
 > **How to read these notes.** Numbers come from the paper unless marked 🔍, which means it is my own calculation or critique, not a claim by the authors. Figures are cropped from the paper.
 
@@ -334,4 +334,4 @@ Not fully. Optimising for movement raises ASR with GCG, which is supportive evid
 
 ---
 
-*Figures © the paper's authors / ACL, from the EMNLP 2024 proceedings. Cite the original paper if you reuse them.*
+*The included paper is an unmodified copy, and the figures are cropped from it. Both © the paper's authors / ACL, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite the original paper if you reuse them.*
