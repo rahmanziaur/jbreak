@@ -2,6 +2,8 @@
 
 **Study notes on:** Lin, He, Xu, Xing, Yamada, Liu, Tang. *Towards Understanding Jailbreak Attacks in LLMs: A Representation Space Analysis.* EMNLP 2024, pp. 7067–7085. [Paper (PDF)](2024.emnlp-main.401.pdf) · [ACL Anthology](https://aclanthology.org/2024.emnlp-main.401/) · [Authors' code](https://github.com/yuplin2333/representation-space-jailbreak)
 
+**Next:** [LLM jailbreak research questions from NeurIPS 2023–2026](neurips-research-questions.md)
+
 > **How to read these notes.** Numbers come from the paper unless marked 🔍, which means it is my own calculation or critique, not a claim by the authors. Figures are cropped from the paper.
 
 **Contents:** [1. Summary](#1-the-paper-in-one-minute) · [2. Background](#2-background-where-this-paper-fits) · [3. Analysis](#3-the-analysis-what-happens-inside-the-model) · [4. Method](#4-the-method-turning-the-observation-into-an-objective) · [5. Results](#5-results) · [6. Limitations](#6-limitations) · [7. Future scope](#7-future-scope-and-research-ideas) · [8. Next steps](#8-suggested-next-steps-for-you)
